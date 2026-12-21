@@ -1,0 +1,6 @@
+{
+  "name": "فحص لحام الأسطوانات",
+  "description": "تطبيق صناعي يعمل دون إنترنت لفحص وتحليل لحامات أسطوانات الغاز المنزلي (12.5 كجم فأكثر) ومقارنة التشابه البصري وإدارة عينات التدريب ونماذج TensorFlow Lite وإصدار تقارير PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">فحص اللحام</string>
+    <string name="app_full_title">فحص لحام الأسطوانات</string>
+    <string name="app_subtitle">نظام مساعد لفحص لحامات أسطوانات الغاز (LPG)</string>
+    <string name="offline_badge">يعمل دون إنترنت</string>
+    <string name="nav_dashboard">الرئيسية</string>
+    <string name="nav_samples">العينات</string>
+    <string name="nav_inspect">فحص ذكي</string>
+    <string name="nav_ai_hub">الذكاء والتدريب</string>
+    <string name="nav_tools">البيانات والأدوات</string>
+
+    <!-- Categories -->
+    <string name="cat_manufacturer">لحام مصنع مؤكد</string>
+    <string name="cat_external">لحام خارجي مؤكد</string>
+    <string name="cat_uncertain">غير متحقق / غير مؤكد</string>
+    <string name="cat_all">الكل</string>
+
+    <!-- Safety Disclaimer -->
+    <string name="safety_disclaimer_title">إخلاء مسؤولية السلامة الفنية</string>
+    <string name="safety_disclaimer_body">هذا التطبيق أداة مساعدة للفحص البصري فقط. لا يجوز أبداً الاعتماد على نتائج تحليل الصور وحدها لقبول أو رفض أو تشغيل أسطوانة غاز مسال (LPG). يجب إحالة أي اشتباه بوجود لحام غير مصرح به أو إصلاح خارجي إلى فني فحص مؤهل ومعتمد.</string>
+
+    <!-- Actions -->
+    <string name="action_register_sample">تسجيل عينة جديدة</string>
+    <string name="action_start_inspection">بدء تحليل فوري</string>
+    <string name="action_take_photo">التقاط بالكاميرا</string>
+    <string name="action_pick_gallery">اختيار من المعرض</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_export_pdf">تصدير تقرير PDF</string>
+    <string name="action_share_pdf">مشاركة التقرير</string>
+    <string name="action_backup">إنشاء نسخة احتياطية</string>
+    <string name="action_restore">استعادة نسخة احتياطية</string>
+    <string name="action_export_dataset">تصدير بيانات التدريب</string>
+    <string name="action_import_model">استيراد نموذج TFLite</string>
+    <string name="action_clear_model">إزالة النموذج الحالي</string>
+    <string name="action_correct_classification">تصحيح التصنيف</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_retry">إعادة المحاولة</string>
+
+    <!-- Errors & Messages -->
+    <string name="error_code_required">يرجى إدخال الرمز التعريفي الفريد للأسطوانة.</string>
+    <string name="error_code_duplicate">هذا الرمز التعريفي مسجّل مسبقاً. استخدم رمزاً فريداً.</string>
+    <string name="error_capacity_invalid">يجب أن تكون السعة 12.5 كجم أو أكثر.</string>
+    <string name="error_images_required">يرجى إرفاق صورتي اللحام الخارجي والداخلي معاً.</string>
+    <string name="error_camera_denied">تم رفض إذن الكاميرا. يمكنك استخدام اختيار الصور من المعرض أو منح الإذن من الإعدادات.</string>
+    <string name="error_backup_failed">تعذر إتمام عملية النسخ الاحتياطي.</string>
+    <string name="error_restore_failed">ملف النسخة الاحتياطية غير صالح أو تالف.</string>
+    <string name="error_model_invalid">ملف النموذج غير صالح أو لا يطابق مواصفات TensorFlow Lite.</string>
+    <string name="msg_sample_saved">تم حفظ العينة المرجعية بنجاح.</string>
+    <string name="msg_sample_updated">تم تحديث سجل العينة بنجاح.</string>
+    <string name="msg_sample_deleted">تم حذف العينة وصورها بنجاح.</string>
+    <string name="msg_pdf_exported">تم إنشاء تقرير PDF بنجاح.</string>
+    <string name="msg_backup_success">تم تصدير النسخة الاحتياطية بنجاح.</string>
+    <string name="msg_restore_success">تمت استعادة البيانات والصور بنجاح.</string>
+    <string name="msg_model_imported">تم استيراد نموذج TFLite بنجاح والتحقق من سلامته.</string>
+    <string name="msg_dataset_exported">تم تصدير حزمة بيانات التدريب بنجاح.</string>
+    <string name="msg_correction_saved">تم تسجيل التصحيح وإضافته إلى سجل الفحص.</string>
+</resources>

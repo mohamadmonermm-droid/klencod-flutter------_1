@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="reports" path="reports/" />
+    <files-path name="backups" path="backups/" />
+    <files-path name="datasets" path="datasets/" />
+    <cache-path name="camera_capture" path="camera_capture/" />
+</paths>
